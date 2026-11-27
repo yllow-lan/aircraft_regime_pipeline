@@ -31,6 +31,8 @@ Stages 2 and 3 both use the preprocessing code in Stage 1. Stage 4 uses results 
 2. **Sensor shortlist.** Standardize the sensors within each regime, then retain enough principal components to explain at least 95% of the variance. Rank the original sensors by their share of the variance in those components. `pca_variance.csv` shows the component cutoff, and `selected_sensors.csv` shows the sensors whose cumulative ranking score first reaches 95%.
 3. **Shortlist validation.** The 95% rule keeps all 16–17 sensors that pass the variance filter in each regime. To try a smaller set, use the top 10 ranked sensors to predict the remaining eligible readings with Ridge regression. `sensor_reconstruction.csv` compares error on held-out training engines with predicting each omitted sensor's training mean. `fraction_squared_error_reduced` is positive when the top 10 beat that baseline. Stages 2 and 3 still use the 95% shortlist.
 
+The bundled `fold_audit.csv` records the original run. Run `python stage1_prepare.py` to regenerate it and the reconstruction table from the same set of folds.
+
 ## How to read a prediction
 
 An engine is identified within its FD subset and split. Checkpoints are cycle 25, cycle 50, ten cycles before its final observed cycle (Final-10), and its final observed cycle (Final). Fixed-cycle checkpoints use engines observed at least that long. Final-10 is a retrospective evaluation point, and the models only see readings through the prediction cycle. True RUL at an earlier test cycle is NASA's final-cycle label plus the number of cycles between that earlier cycle and the final recorded cycle.

@@ -1,0 +1,9 @@
+subset,engine_id,engine_key,cycle,regime,checkpoint,actual_rul,predicted_rul,actual_risk_20,predicted_risk_20,actual_risk_30,predicted_risk_30,selection_rule
+FD001,20,FD001:20,25,C1,T25,175,116.14700766232949,0,0,0,0,Preselected engine 20 with all four checkpoints
+FD001,20,FD001:20,50,C1,T50,150,133.59366261120385,0,0,0,0,Preselected engine 20 with all four checkpoints
+FD001,20,FD001:20,174,C1,Final-10,26,46.31050050628089,0,0,1,1,Preselected engine 20 with all four checkpoints
+FD001,20,FD001:20,184,C1,Final,16,14.450247389128926,1,1,1,1,Preselected engine 20 with all four checkpoints
+FD002,1,FD002:1,25,C3,T25,251,131.24351899152188,0,0,0,0,Lowest engine ID with all four checkpoints and multiple regimes
+FD002,1,FD002:1,50,C6,T50,226,143.6570720320924,0,0,0,0,Lowest engine ID with all four checkpoints and multiple regimes
+FD002,1,FD002:1,248,C1,Final-10,28,15.478430890548356,0,0,1,1,Lowest engine ID with all four checkpoints and multiple regimes
+FD002,1,FD002:1,258,C2,Final,18,12.915094935930629,1,1,1,1,Lowest engine ID with all four checkpoints and multiple regimes

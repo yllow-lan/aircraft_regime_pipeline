@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+/data/train_FD*.txt
+/data/test_FD*.txt
+/data/RUL_FD*.txt
+/data/NASA_dataset_readme.txt
